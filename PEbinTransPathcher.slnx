@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="PEbinTransPathcher.vcxproj" Id="831a7b30-8e30-410e-a49c-f586cbdce920" />
+</Solution>
